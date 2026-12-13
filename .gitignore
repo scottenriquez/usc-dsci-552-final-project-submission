@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Keras model files
+*.keras
+
+# macOS
+.DS_Store
